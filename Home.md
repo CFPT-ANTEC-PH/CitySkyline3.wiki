@@ -29,5 +29,5 @@ Le gameplay consistera à observer la circulation routière, et à contrôler un
 ## 4. Tests et Assurance Qualité
 
 ### 4.1 Stratégie de Test
-Nous mettrons en place une stratégie de test exhaustive, y compris des tests unitaires, des tests de convivialité, des tests de performance, et des tests de simulation de trafic.
+Nous mettrons en place une stratégie de test exhaustive, y compris des tests unitaires, des tests de performance, et des tests de simulation de trafic.
 
